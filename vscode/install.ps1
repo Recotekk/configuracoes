@@ -12,7 +12,7 @@ $settingsSource = Join-Path $scriptDir "settings.json"
 $extensionsFile = Join-Path $scriptDir "extensions.txt"
 
 if (-not (Test-Path $settingsSource)) {
-    Write-Error "Nao encontrei $settingsSource — rode o script de dentro da pasta do repo."
+    Write-Error "Nao encontrei $settingsSource - rode o script de dentro da pasta do repo."
     exit 1
 }
 
