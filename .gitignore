@@ -1,0 +1,4 @@
+# nao versionar segredos ou caches
+*.log
+.DS_Store
+Thumbs.db
