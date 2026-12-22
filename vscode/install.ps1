@@ -33,3 +33,5 @@ foreach ($ext in $exts) {
 
 Write-Host ""
 Write-Host "Pronto. Reinicie o VS Code para aplicar tudo."
+Write-Host ""
+Read-Host "Pressione Enter para fechar"
